@@ -16,7 +16,7 @@ Bienvenue sur mon profil GitHub !
 ![image](https://github.com/user-attachments/assets/ddd94586-c0b8-4a8e-9e03-f61c984c850e)
 
 - ARMA MOD FRANCE - Véhicule blindé léger
-<img width="1920" height="1080" alt="Sans titre-1 (1)" src="https://github.com/user-attachments/assets/8d98ff62-9704-4104-a25f-1ac039e4a994" />
+![image](https://github.com/user-attachments/assets/8d98ff62-9704-4104-a25f-1ac039e4a994)
 ![image](https://github.com/user-attachments/assets/1d3ca2cb-b3f0-4dd3-90f0-e97f3eb85d03)
 ![image](https://github.com/user-attachments/assets/d7170570-4499-49bb-821b-1d579df44489)
 
