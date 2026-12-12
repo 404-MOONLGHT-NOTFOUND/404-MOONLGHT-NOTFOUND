@@ -1,7 +1,9 @@
-# Hello, bienvenue sur mon profil GitHub 👋
+# Hello, bienvenue sur mon GitHub 👋
 
-- 🎮 Développeur de mods sur le simulateur militaire ARMA Reforger 
+- 🎮 Ancien développeur de mods sur le simulateur militaire ARMA Reforger
 - 🧠 Curieux de tout ce qui est en lien au scripting, modding et création 3D dans l'univers du jeu vidéo
-- ⌨️ En train d'apprendre les bases C et C++ et des bases algorithmiques
+- ⌨️ En train d'apprendre les bases C et C++ et des bases algorithmiques complexes
+- 📈 Passionné par la finance, les mathématiques et l'informatique
+- 🎓 Terminale STI2D option Système d'information numérique
 
 📫 Contact : Discord `moonlght25565`
