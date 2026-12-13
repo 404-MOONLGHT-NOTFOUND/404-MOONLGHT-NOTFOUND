@@ -1,8 +1,9 @@
 # Hello, bienvenue sur mon GitHub 👋
 
+## A propos de moi:
 - 🎮 Ancien développeur de mods sur le simulateur militaire ARMA Reforger
 - 🧠 Curieux de tout ce qui est en lien au scripting, modding et création 3D dans l'univers du jeu vidéo
-- ⌨️ En train d'apprendre les bases C et C++ et des bases algorithmiques complexes
+- 💡 En train d'apprendre les bases C et C++ et des bases algorithmiques complexes
 - 📈 Passionné par la finance, les mathématiques et l'informatique
 - 🎓 Terminale STI2D option Système d'information numérique
 
@@ -28,5 +29,6 @@
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
 
-
-📫 Contact : Discord `moonlght25565`
+## Contacts:
+- Discord `moonlght25565`
+- Email `moonlght25565@gmail.com`
